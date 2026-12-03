@@ -1,5 +1,5 @@
 body{
-    background-color:#8D456B;
+    background-color:#B57993;
     position: relative;
     margin:auto;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -8,7 +8,7 @@ body{
     height:100dvh;
     overflow-y: hidden;
     overflow-x:hidden;
-    background-image: url(DressupGame_Assets/Scenes/background1.webp);
+    background-image: url(DressupGame_Assets/Scenes/background3.webp);
     background-size: 2061px;
     box-shadow: inset 0px 0px 50px #5914374d;
     padding-top: 3px;
@@ -370,6 +370,7 @@ img{
     border-radius: 5px;
     gap: 9px;
     margin: auto;
+    
 }
 
 
@@ -382,6 +383,7 @@ img{
     display: block;
     border-radius: 10px;
     margin: auto;
+    
 }
 
 
@@ -1144,13 +1146,13 @@ img.eyemakeups{
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #8D456B;
+  background-color: #B57993;
   z-index: 9999;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  background-image: url(DressupGame_Assets/Scenes/background1.webp);
+  background-image: url(DressupGame_Assets/Scenes/background3.webp);
   background-size: 2061px;
   box-shadow: inset 0px 0px 50px #5914374d;
 }
@@ -1267,14 +1269,13 @@ span{
     height: 100%;
     z-index: 9998;
     display: none;
-
     user-select: none;
-    background-color: #6b4c732b;
+      -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
 
 
 .link{
-
     border-radius: 7px;
     background: linear-gradient(180deg, #C094A4 0%, #C08FA1 44.06%, #C0829A 47.89%, #B57E93 93.86%);
     text-align: center;
@@ -1308,6 +1309,11 @@ span{
     position:relative;
     top:10px;
     margin:auto;
+    border-radius: 10px;
+    box-shadow: 2px 5px 20px -8px #412b55;
+    -webkit-box-shadow: 2px 5px 20px -8px #412b55;
+    -moz-box-shadow: 2px 5px 20px -8px #412b55;
+    background: linear-gradient(180deg, #c7a4b000 20.19%, #BE9CA7 67.31%, #BD879E 100%);
 }
 @media screen and (max-width:396px){
 .bottombox{
